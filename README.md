@@ -1,16 +1,34 @@
-## Hi there 👋
+# Good morning, I'm PotterTeresa555 🏔️
 
-<!--
-**PotterTeresa555/PotterTeresa555** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher · Currently learning Java
 
-Here are some ideas to get you started:
+**Daily drivers:** `Rust` · `OCaml` · `Go` · `Kotlin` · `Haskell`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently
+
+- 🧪 Exploring clean code
+- 🔨 Building a game prototype
+- 📍 Around Pittsburgh, United States
+
+### Who am I
+
+- 🔭 Currently building a tool that scratches my own itch
+- 🌱 Learning Turkish and Ukrainian
+- 🗣️ Native Hungarian, conversational Norwegian
+- 🎯 Interested in Linux and APIs
+
+### Spoken languages
+
+- Speaks Latvian, Greek & a bit of Bulgarian
+
+### Curious about
+
+- Linux
+- APIs
+
+### Beyond code
+
+- Enjoys self-hosting and hot sauce
+- Weekends are for side projects and long walks
+
+_Have a good one!_
